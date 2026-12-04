@@ -1,7 +1,7 @@
 // Recomputes every number quoted in README.md and datapackage.json from data/*.csv (see FACT.md).
 //   node scripts/facts.mjs        (no dependencies; Node 18+)
-import {readFileSync} from "node:fs"; import {parseCSV} from "./scripts/csv.mjs";
-const C=parseCSV(readFileSync("data/energy-by-country.csv","utf8")).records, R=parseCSV(readFileSync("data/world-and-regions.csv","utf8")).records, P=parseCSV(readFileSync("data/population.csv","utf8")).records, E=parseCSV(readFileSync("data/countries.csv","utf8")).records;
+import {readFileSync} from "node:fs"; import {parseCSV} from "./csv.mjs";
+const C=parseCSV(readFileSync(new URL("../data/energy-by-country.csv", import.meta.url),"utf8")).records, R=parseCSV(readFileSync(new URL("../data/world-and-regions.csv", import.meta.url),"utf8")).records, P=parseCSV(readFileSync(new URL("../data/population.csv", import.meta.url),"utf8")).records, E=parseCSV(readFileSync(new URL("../data/countries.csv", import.meta.url),"utf8")).records;
 const w=(f,m,y)=>+R.find(r=>r.region==="World"&&r.fuel===f&&r.measure===m&&+r.year===y).value;
 const rg=(n,f,m,y)=>+R.find(r=>r.region===n&&r.fuel===f&&r.measure===m&&+r.year===y).value;
 const c=(n,f,m,y)=>+C.find(r=>r.country===n&&r.fuel===f&&r.measure===m&&+r.year===y)?.value;
