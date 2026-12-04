@@ -1,0 +1,227 @@
+iso3,country,eia_code,status,first_year,last_year
+AFG,Afghanistan,AFG,current,1980,2024
+ALB,Albania,ALB,current,1980,2024
+DZA,Algeria,DZA,current,1980,2024
+ASM,American Samoa,ASM,current,1980,2024
+AGO,Angola,AGO,current,1980,2024
+ATA,Antarctica,ATA,current,1980,2024
+ATG,Antigua and Barbuda,ATG,current,1980,2024
+ARG,Argentina,ARG,current,1980,2024
+ARM,Armenia,ARM,current,1992,2024
+ABW,Aruba,ABW,current,1986,2024
+AUS,Australia,AUS,current,1980,2024
+AUT,Austria,AUT,current,1980,2024
+AZE,Azerbaijan,AZE,current,1992,2024
+BHR,Bahrain,BHR,current,1980,2024
+BGD,Bangladesh,BGD,current,1980,2024
+BRB,Barbados,BRB,current,1980,2024
+BLR,Belarus,BLR,current,1992,2024
+BEL,Belgium,BEL,current,1980,2024
+BLZ,Belize,BLZ,current,1980,2024
+BEN,Benin,BEN,current,1980,2024
+BMU,Bermuda,BMU,current,1980,2024
+BTN,Bhutan,BTN,current,1980,2024
+BOL,Bolivia,BOL,current,1980,2024
+BIH,Bosnia and Herzegovina,BIH,current,1992,2024
+BWA,Botswana,BWA,current,1980,2024
+BRA,Brazil,BRA,current,1980,2024
+VGB,British Virgin Islands,VGB,current,1980,2024
+BRN,Brunei,BRN,current,1980,2024
+BGR,Bulgaria,BGR,current,1980,2024
+BFA,Burkina Faso,BFA,current,1980,2024
+MMR,Burma,MMR,current,1980,2024
+BDI,Burundi,BDI,current,1980,2024
+CPV,Cabo Verde,CPV,current,1980,2024
+KHM,Cambodia,KHM,current,1980,2024
+CMR,Cameroon,CMR,current,1980,2024
+CAN,Canada,CAN,current,1980,2024
+CYM,Cayman Islands,CYM,current,1980,2024
+CAF,Central African Republic,CAF,current,1980,2024
+TCD,Chad,TCD,current,1980,2024
+CHL,Chile,CHL,current,1980,2024
+CHN,China,CHN,current,1980,2024
+COL,Colombia,COL,current,1980,2024
+COM,Comoros,COM,current,1980,2024
+COG,Congo-Brazzaville,COG,current,1980,2024
+COD,Congo-Kinshasa,COD,current,1980,2024
+COK,Cook Islands,COK,current,1980,2024
+CRI,Costa Rica,CRI,current,1980,2024
+CIV,Cote d'Ivoire,CIV,current,1980,2024
+HRV,Croatia,HRV,current,1992,2024
+CUB,Cuba,CUB,current,1980,2024
+CYP,Cyprus,CYP,current,1980,2024
+CZE,Czechia,CZE,current,1993,2024
+DNK,Denmark,DNK,current,1980,2024
+DJI,Djibouti,DJI,current,1980,2024
+DMA,Dominica,DMA,current,1980,2024
+DOM,Dominican Republic,DOM,current,1980,2024
+ECU,Ecuador,ECU,current,1980,2024
+EGY,Egypt,EGY,current,1980,2024
+SLV,El Salvador,SLV,current,1980,2024
+GNQ,Equatorial Guinea,GNQ,current,1980,2024
+ERI,Eritrea,ERI,current,1994,2024
+EST,Estonia,EST,current,1992,2024
+SWZ,Eswatini,SWZ,current,1980,2024
+ETH,Ethiopia,ETH,current,1980,2024
+FLK,Falkland Islands,FLK,current,1980,2024
+FRO,Faroe Islands,FRO,current,1980,2024
+FJI,Fiji,FJI,current,1980,2024
+FIN,Finland,FIN,current,1980,2024
+CSK,Former Czechoslovakia,CSK,former,1980,1992
+SCG,Former Serbia and Montenegro,SCG,former,1992,2005
+SUN,Former U.S.S.R.,SUN,former,1980,1991
+YUG,Former Yugoslavia,YUG,former,1980,1991
+FRA,France,FRA,current,1980,2024
+GUF,French Guiana,GUF,current,1980,2024
+PYF,French Polynesia,PYF,current,1980,2024
+GAB,Gabon,GAB,current,1980,2024
+GMB,"Gambia, The",GMB,current,1980,2024
+GEO,Georgia,GEO,current,1992,2024
+DEU,Germany,DEU,current,1991,2024
+DDR,"Germany, East",DDR,former,1980,1990
+,"Germany, West",DEUW,former,1980,1990
+GHA,Ghana,GHA,current,1980,2024
+GIB,Gibraltar,GIB,current,1980,2024
+GRC,Greece,GRC,current,1980,2024
+GRL,Greenland,GRL,current,1980,2024
+GRD,Grenada,GRD,current,1980,2024
+GLP,Guadeloupe,GLP,current,1980,2024
+GUM,Guam,GUM,current,1980,2024
+GTM,Guatemala,GTM,current,1980,2024
+GIN,Guinea,GIN,current,1980,2024
+GNB,Guinea-Bissau,GNB,current,1980,2024
+GUY,Guyana,GUY,current,1980,2024
+HTI,Haiti,HTI,current,1980,2024
+HND,Honduras,HND,current,1980,2024
+HKG,Hong Kong,HKG,current,1980,2024
+HUN,Hungary,HUN,current,1980,2024
+ISL,Iceland,ISL,current,1980,2024
+IND,India,IND,current,1980,2024
+IDN,Indonesia,IDN,current,1980,2024
+IRN,Iran,IRN,current,1980,2024
+IRQ,Iraq,IRQ,current,1980,2024
+IRL,Ireland,IRL,current,1980,2024
+ISR,Israel,ISR,current,1980,2024
+ITA,Italy,ITA,current,1980,2024
+JAM,Jamaica,JAM,current,1980,2024
+JPN,Japan,JPN,current,1980,2024
+JOR,Jordan,JOR,current,1980,2024
+KAZ,Kazakhstan,KAZ,current,1992,2024
+KEN,Kenya,KEN,current,1980,2024
+KIR,Kiribati,KIR,current,1980,2024
+XKX,Kosovo,XKS,current,2008,2024
+KWT,Kuwait,KWT,current,1980,2024
+KGZ,Kyrgyzstan,KGZ,current,1992,2024
+LAO,Laos,LAO,current,1980,2024
+LVA,Latvia,LVA,current,1992,2024
+LBN,Lebanon,LBN,current,1980,2024
+LSO,Lesotho,LSO,current,1980,2024
+LBR,Liberia,LBR,current,1980,2024
+LBY,Libya,LBY,current,1980,2024
+LTU,Lithuania,LTU,current,1992,2024
+LUX,Luxembourg,LUX,current,1980,2024
+MAC,Macau,MAC,current,1980,2024
+MDG,Madagascar,MDG,current,1980,2024
+MWI,Malawi,MWI,current,1980,2024
+MYS,Malaysia,MYS,current,1980,2024
+MDV,Maldives,MDV,current,1980,2024
+MLI,Mali,MLI,current,1980,2024
+MLT,Malta,MLT,current,1980,2024
+MTQ,Martinique,MTQ,current,1980,2024
+MRT,Mauritania,MRT,current,1980,2024
+MUS,Mauritius,MUS,current,1980,2024
+MEX,Mexico,MEX,current,1980,2024
+FSM,Micronesia,FSM,current,1980,2024
+MDA,Moldova,MDA,current,1992,2024
+MNG,Mongolia,MNG,current,1980,2024
+MNE,Montenegro,MNE,current,2006,2024
+MSR,Montserrat,MSR,current,1980,2024
+MAR,Morocco,MAR,current,1980,2024
+MOZ,Mozambique,MOZ,current,1980,2024
+NAM,Namibia,NAM,current,1990,2024
+NRU,Nauru,NRU,current,1980,2024
+NPL,Nepal,NPL,current,1980,2024
+NLD,Netherlands,NLD,current,1980,2024
+ANT,Netherlands Antilles,NLDA,former,1980,2024
+NCL,New Caledonia,NCL,current,1980,2024
+NZL,New Zealand,NZL,current,1980,2024
+NIC,Nicaragua,NIC,current,1980,2024
+NER,Niger,NER,current,1980,2024
+NGA,Nigeria,NGA,current,1980,2024
+NIU,Niue,NIU,current,1980,2024
+PRK,North Korea,PRK,current,1980,2024
+MKD,North Macedonia,MKD,current,1992,2024
+MNP,Northern Mariana Islands,MNP,current,1980,2024
+NOR,Norway,NOR,current,1980,2024
+OMN,Oman,OMN,current,1980,2024
+PAK,Pakistan,PAK,current,1980,2024
+PSE,Palestinian Territories,PSE,current,1997,2024
+PAN,Panama,PAN,current,1980,2024
+PNG,Papua New Guinea,PNG,current,1980,2024
+PRY,Paraguay,PRY,current,1980,2024
+PER,Peru,PER,current,1980,2024
+PHL,Philippines,PHL,current,1980,2024
+POL,Poland,POL,current,1980,2024
+PRT,Portugal,PRT,current,1980,2024
+PRI,Puerto Rico,PRI,current,1980,2024
+QAT,Qatar,QAT,current,1980,2024
+REU,Reunion,REU,current,1980,2024
+ROU,Romania,ROU,current,1980,2024
+RUS,Russia,RUS,current,1992,2024
+RWA,Rwanda,RWA,current,1980,2024
+SHN,Saint Helena,SHN,current,1980,2024
+KNA,Saint Kitts and Nevis,KNA,current,1980,2024
+LCA,Saint Lucia,LCA,current,1980,2024
+SPM,Saint Pierre and Miquelon,SPM,current,1980,2024
+VCT,Saint Vincent/Grenadines,VCT,current,1980,2024
+WSM,Samoa,WSM,current,1980,2024
+STP,Sao Tome and Principe,STP,current,1980,2024
+SAU,Saudi Arabia,SAU,current,1980,2024
+SEN,Senegal,SEN,current,1980,2024
+SRB,Serbia,SRB,current,2006,2024
+SYC,Seychelles,SYC,current,1980,2024
+SLE,Sierra Leone,SLE,current,1980,2024
+SGP,Singapore,SGP,current,1980,2024
+SVK,Slovakia,SVK,current,1993,2024
+SVN,Slovenia,SVN,current,1992,2024
+SLB,Solomon Islands,SLB,current,1980,2024
+SOM,Somalia,SOM,current,1980,2024
+ZAF,South Africa,ZAF,current,1980,2024
+KOR,South Korea,KOR,current,1980,2024
+SSD,South Sudan,SSD,current,2012,2024
+ESP,Spain,ESP,current,1980,2024
+LKA,Sri Lanka,LKA,current,1980,2024
+SDN,Sudan,SDN,current,1980,2024
+SUR,Suriname,SUR,current,1980,2024
+SWE,Sweden,SWE,current,1980,2024
+CHE,Switzerland,CHE,current,1980,2024
+SYR,Syria,SYR,current,1980,2024
+TWN,Taiwan,TWN,current,1980,2024
+TJK,Tajikistan,TJK,current,1992,2024
+TZA,Tanzania,TZA,current,1980,2024
+THA,Thailand,THA,current,1980,2024
+BHS,The Bahamas,BHS,current,1980,2024
+TLS,Timor-Leste,TLS,current,2003,2024
+TGO,Togo,TGO,current,1980,2024
+TON,Tonga,TON,current,1980,2024
+TTO,Trinidad and Tobago,TTO,current,1980,2024
+TUN,Tunisia,TUN,current,1980,2024
+TUR,Turkiye,TUR,current,1980,2024
+TKM,Turkmenistan,TKM,current,1992,2024
+TCA,Turks and Caicos Islands,TCA,current,1980,2024
+TUV,Tuvalu,TUV,current,1980,2024
+VIR,U.S. Virgin Islands,VIR,current,1980,2024
+UGA,Uganda,UGA,current,1980,2024
+UKR,Ukraine,UKR,current,1992,2024
+ARE,United Arab Emirates,ARE,current,1980,2024
+GBR,United Kingdom,GBR,current,1980,2024
+USA,United States,USA,current,1980,2024
+URY,Uruguay,URY,current,1980,2024
+UZB,Uzbekistan,UZB,current,1992,2024
+VUT,Vanuatu,VUT,current,1980,2024
+VEN,Venezuela,VEN,current,1980,2024
+VNM,Vietnam,VNM,current,1980,2024
+ESH,Western Sahara,ESH,current,1980,2024
+YEM,Yemen,YEM,current,1980,2024
+ZMB,Zambia,ZMB,current,1980,2024
+ZWE,Zimbabwe,ZWE,current,1980,2024
