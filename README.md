@@ -2,7 +2,7 @@ Energy produced and used in 226 countries and territories every year from 1980 t
 
 ## What stands out
 
-- **World energy use has more than doubled**, from 281 quads in 1980 to 606 in 2024. The only clear fall was 2020 (down 4%).
+- **World energy use has more than doubled**, from 281 quads in 1980 to 606 in 2024. The largest fall was 2020 (down 4%); 1981 and 2009 each fell about 1%.
 - **China alone used 28% of it in 2024**: 171 quads, against 95 for the United States and 37 for India. China used 19 quads in 1980; India 3.
 - **Fossil fuels still supply about 88% of the world's energy**, down from 94% in 1980. Oil is the largest at about 200 quads, then coal at about 180 and gas at about 155.
 - **Coal has more than doubled** (79 quads in 1980, 180 in 2024), and China burns 59% of the world's coal (105 quads).
@@ -22,7 +22,7 @@ All values come from the US Energy Information Administration (EIA). Long format
 
 ## Caveats
 
-- **Oil and total production start in 1984.** EIA gives zero, not a value, for oil production in 1980 to 1983 (except the United States) and for the Soviet Union in every year. Those zeros are left out here, so total production is missing for those years, and world total production starts in 1992. Consumption has no such gap.
+- **Oil and total production start in 1984.** EIA gives zero, not a value, for oil production in 1980 to 1983 (except the United States) and for the Soviet Union in every year, which leaves its all-fuels production total incomplete. Those oil values and totals are left out here, and world total production starts in 1992. Consumption has no such gap.
 - **Missing is missing.** Values EIA marks `--`, `NA` or `ie` (included elsewhere) are left out, not set to zero.
 - **Consumption does not quite add up.** The five fuels differ from the all-fuels total by up to 1.4 quads at world level (0.2%) because of EIA's rounding and stock changes. Production adds up exactly.
 - **"Renewables" is EIA's "renewables and other"**: hydro, biomass and waste, geothermal, wind, solar and tide, plus other sources and, for consumption, net electricity imports (which can make it negative for a small country).
