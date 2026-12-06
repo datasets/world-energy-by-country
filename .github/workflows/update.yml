@@ -1,8 +1,6 @@
 # Re-fetches EIA's International Energy Statistics bulk file (INTL.zip), keeps the
 # series this dataset uses, and rebuilds data/*.csv. EIA revises and extends the
-# data a few times a year; this runs monthly (20th, UTC). When the data changed
-# it pushes a review branch and opens an issue instead of committing to main,
-# because the README and the chart descriptions quote dated figures. The fetch
+# data a few times a year; this runs monthly (20th, UTC). When the data changed it passes the data gate (datasets/datapressr) and is committed to main; an issue flags the quoted figures for an agent to update. The fetch
 # fails loudly on any HTTP error, a missing or reshaped file or too few series,
 # and the build fails, and nothing is pushed, if EIA's series change shape, a
 # fuel no longer adds up to its total or the data get shorter.
@@ -29,7 +27,8 @@ jobs:
         run: node scripts/fetch.mjs
       - name: Build CSVs
         run: node scripts/build.mjs
-      - name: If the data changed, push a review branch and open an issue
+      - uses: datasets/datapressr/.github/actions/data-gate@main
+      - name: Commit to main when the data changed; flag the quoted figures for an agent
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -37,12 +36,10 @@ jobs:
             echo "Data unchanged; nothing to do"
             exit 0
           fi
-          branch="refresh/$(date -u +%Y-%m-%d)"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git switch -c "$branch"
           git add data/ archive/
           git commit -m "Rebuild from new EIA data (to $(awk -F, 'NR>1{y=$3>y?$3:y} END{print y}' data/energy-by-country.csv))"
-          git push origin "$branch"
+          git push origin HEAD:main
           git diff --stat HEAD~1 -- data/ > /tmp/stat.txt
-          gh issue create --title "New EIA energy data on $branch" --body "The monthly refresh found changed EIA data and pushed it to \`$branch\`. Before merging: update README.md (intro, What stands out, caveats), the datapackage.json description and the three view descriptions and annotations (years, latest values), and MIN_LAST_YEAR in scripts/build.mjs, and fact-check any changed headline number. Diff: $(cat /tmp/stat.txt)"
+          gh issue create --title "EIA energy data refreshed on $(date -u +%F): update the quoted figures" --body "The refresh found changed EIA data; the data gate passed and the data is on main. For an agent (no human review needed): update README.md (intro, What stands out, caveats), the datapackage.json description and the three view descriptions and annotations (years, latest values), and MIN_LAST_YEAR in scripts/build.mjs; fact-check any changed headline number. Diff: $(cat /tmp/stat.txt)"
