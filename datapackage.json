@@ -407,7 +407,7 @@
       "resourceName": "world-and-regions",
       "specType": "plot",
       "title": "Asia and Oceania now use nearly half the world's energy",
-      "description": "Asia and Oceania went from about 50 quadrillion Btu in 1980 to about 290 in 2024, nearly half of world use. North America is up by a third to about 115; Europe has fallen to about 68, below its 1980 level of 72.",
+      "description": "Asia and Oceania went from about 50 quadrillion Btu in 1980 to about 290 in 2024, nearly half of world use. North America is up by a third to about 115; Europe has fallen to about 67, below its 1980 level of 72.",
       "spec": {
         "height": 400,
         "marginLeft": 56,
@@ -509,7 +509,7 @@
               {
                 "year": 2024,
                 "value": 67,
-                "label": "Europe: about 68"
+                "label": "Europe: about 67"
               }
             ],
             "x": "year",
