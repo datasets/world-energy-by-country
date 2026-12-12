@@ -1,7 +1,7 @@
 {
   "name": "world-energy-by-country",
   "title": "Energy Production and Consumption by Country",
-  "description": "Energy production and consumption in every country since 1980, by fuel: coal, oil, gas, nuclear and renewables. The world used about 600 quadrillion Btu in 2024, more than twice the 1980 total, and China alone used 28%.",
+  "description": "The world used more than twice as much energy in 2024 as in 1980, and China alone used 28% of it. Energy production and consumption for every country since 1980, by fuel (coal, oil, gas, nuclear and renewables), from the US Energy Information Administration.",
   "status": "monitored",
   "keywords": [
     "energy consumption by country",
@@ -293,7 +293,7 @@
       "name": "world-consumption",
       "resourceName": "world-and-regions",
       "specType": "plot",
-      "title": "World energy consumption since 1980",
+      "title": "The world uses twice as much energy as it did in 1980",
       "description": "Primary energy used worldwide, in quadrillion Btu. Use roughly doubled, from about 280 in 1980 to about 600 in 2024. The largest fall was the 2020 Covid year, down 4%; 1981 and 2009 each lost about 1%.",
       "spec": {
         "height": 400,
@@ -406,7 +406,7 @@
       "name": "regional-consumption",
       "resourceName": "world-and-regions",
       "specType": "plot",
-      "title": "Energy use by world region since 1980",
+      "title": "Asia and Oceania now use nearly half the world's energy",
       "description": "Asia and Oceania went from about 50 quadrillion Btu in 1980 to about 290 in 2024, nearly half of world use. North America is up by a third to about 115; Europe has fallen to about 68, below its 1980 level of 72.",
       "spec": {
         "height": 400,
@@ -525,7 +525,7 @@
       "name": "consumption-by-fuel",
       "resourceName": "world-and-regions",
       "specType": "plot",
-      "title": "World energy use by fuel since 1980",
+      "title": "Oil is still the biggest fuel, but coal and gas are catching up",
       "description": "Oil is still the biggest fuel at about 200 quadrillion Btu in 2024, but coal has more than doubled to about 180 and gas has nearly tripled to about 155. Renewables grew fivefold to about 43 and nuclear to about 28.",
       "spec": {
         "height": 400,
