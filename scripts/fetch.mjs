@@ -11,7 +11,7 @@
 
 import { writeFileSync, readFileSync, existsSync } from "node:fs";
 import { createHash } from "node:crypto";
-import { gzipSync, inflateRawSync } from "node:zlib";
+import { gzipSync, gunzipSync, inflateRawSync } from "node:zlib";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { SERIES_RE, WANTED } from "./series.mjs";
@@ -67,6 +67,23 @@ for (const line of file.data.toString("utf8").split("\n")) {
   if (!m || !WANTED.has(`${m[1]}-${m[2]}-${m[4]}`)) continue;
   kept.push(line);
   counts.set(`${m[1]}-${m[2]}-${m[4]}`, (counts.get(`${m[1]}-${m[2]}-${m[4]}`) || 0) + 1);
+}
+// EIA sometimes ships a partial file: its 18 December 2026 edition left out every region except the World and all
+// per-capita and population series, and changed no value in the rest. When series we already hold are missing,
+// keep the archived copy: stop quietly if the file has nothing new in what is left, and fail if a value moved.
+const archived = new Map();
+const archivePath = join(ARCHIVE, "intl-selected-series.jsonl.gz");
+if (existsSync(archivePath)) for (const l of gunzipSync(readFileSync(archivePath)).toString("utf8").split("\n")) {
+  if (l) { const d = JSON.parse(l); archived.set(d.series_id, JSON.stringify(d.data)); }
+}
+const fresh = new Map(kept.map((l) => { const d = JSON.parse(l); return [d.series_id, JSON.stringify(d.data)]; }));
+const missing = [...archived.keys()].filter((id) => !fresh.has(id));
+if (missing.length) {
+  const moved = [...fresh].filter(([id, data]) => archived.get(id) !== data).map(([id]) => id);
+  const what = `EIA's file (last modified ${lastModified}) lacks ${missing.length} of the ${archived.size} series we hold, e.g. ${missing.slice(0, 3).join(", ")}`;
+  if (fresh.size < 1000 || moved.length) fail(`${what}; ${moved.length} of its ${fresh.size} series are new or changed, e.g. ${moved.slice(0, 3).join(", ")}`);
+  console.log(`::warning::${what}. The ${fresh.size} it has are unchanged, so the archived edition stays and nothing is written.`);
+  process.exit(0);
 }
 for (const w of WANTED) if ((counts.get(w) || 0) < 200) fail(`only ${counts.get(w) || 0} series of type ${w} in the file (expected about 265)`);
 console.log(`INTL.txt: ${total} lines, kept ${kept.length} series of ${WANTED.size} types`);
