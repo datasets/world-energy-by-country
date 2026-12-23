@@ -548,7 +548,7 @@
           "grid": true,
           "domain": [
             0,
-            700
+            220
           ],
           "label": "Quadrillion Btu"
         },
@@ -557,8 +557,131 @@
             "type": "line",
             "x": "year",
             "y": "value",
-            "stroke": "fuel",
-            "sort": "year"
+            "stroke": "#111827",
+            "sort": "year",
+            "filter": {
+              "field": "fuel",
+              "eq": "oil"
+            }
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "value",
+            "stroke": "#2563eb",
+            "sort": "year",
+            "filter": {
+              "field": "fuel",
+              "eq": "coal"
+            }
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "value",
+            "stroke": "#8b929d",
+            "sort": "year",
+            "filter": {
+              "field": "fuel",
+              "eq": "gas"
+            }
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "value",
+            "stroke": "#4b5563",
+            "sort": "year",
+            "filter": {
+              "field": "fuel",
+              "eq": "renewables"
+            }
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "value",
+            "stroke": "#c3c8d0",
+            "sort": "year",
+            "filter": {
+              "field": "fuel",
+              "eq": "nuclear"
+            }
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2024,
+                "v": 201.3,
+                "label": "Oil: 200"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dy": -9,
+            "textAnchor": "end"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2024,
+                "v": 179.7,
+                "label": "Coal: 180"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dy": 14,
+            "textAnchor": "end"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2024,
+                "v": 155.5,
+                "label": "Gas: 155"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dy": 14,
+            "textAnchor": "end"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2024,
+                "v": 42.7,
+                "label": "Renewables: 43"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dy": -9,
+            "textAnchor": "end"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2024,
+                "v": 28.4,
+                "label": "Nuclear: 28"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dy": 14,
+            "textAnchor": "end"
           }
         ]
       }
