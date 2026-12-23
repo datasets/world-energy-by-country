@@ -525,8 +525,8 @@
       "name": "consumption-by-fuel",
       "resourceName": "world-and-regions",
       "specType": "plot",
-      "title": "Oil is still the biggest fuel, but coal and gas are catching up",
-      "description": "Oil is still the biggest fuel at about 200 quadrillion Btu in 2024, but coal has more than doubled to about 180 and gas has nearly tripled to about 155. Renewables grew fivefold to about 43 and nuclear to about 28.",
+      "title": "Oil is still the biggest fuel, but its lead over coal and gas is smaller than in 1980",
+      "description": "Oil is still the biggest fuel at about 200 quadrillion Btu in 2024, but coal has more than doubled to about 180 and gas has nearly tripled to about 155. Renewables grew fivefold to about 43, and nuclear nearly fourfold to about 28.",
       "spec": {
         "height": 400,
         "marginLeft": 56,
