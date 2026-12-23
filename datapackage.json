@@ -627,16 +627,17 @@
             "type": "text",
             "staticData": [
               {
-                "year": 2024,
-                "v": 179.7,
-                "label": "Coal: 180"
+                "year": 2005,
+                "v": 128.3,
+                "label": "Coal: 180 in 2024"
               }
             ],
             "x": "year",
             "y": "v",
             "text": "label",
-            "dy": 14,
-            "textAnchor": "end"
+            "dy": -6,
+            "textAnchor": "end",
+            "dx": -6
           },
           {
             "type": "text",
@@ -650,7 +651,7 @@
             "x": "year",
             "y": "v",
             "text": "label",
-            "dy": 14,
+            "dy": 20,
             "textAnchor": "end"
           },
           {
