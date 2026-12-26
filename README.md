@@ -18,7 +18,7 @@ All values come from the US Energy Information Administration (EIA). Long format
 - `data/population.csv`: EIA's population by country and year, in thousands, so per-capita figures can be made for any fuel.
 - `data/countries.csv`: the list of 226 entities with ISO code, EIA code, whether current or former, and first and last year.
 
-"Primary energy" counts fuels at their heat content (EIA's Btu measure), so nuclear and renewable electricity are counted by EIA's own conversion, not at generated kilowatt-hours.
+"Primary energy" counts fuels at their heat content. Hydro, wind and solar power are counted at the energy in the electricity itself (3,412 Btu per kilowatt-hour), so fossil fuels' share is higher here than in sources that count renewables at the fuel they replace. Nuclear power is counted at the heat its reactors produce.
 
 ## Caveats
 
