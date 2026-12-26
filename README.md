@@ -4,7 +4,7 @@ Energy produced and used in 226 countries and territories every year from 1980 t
 
 - **World energy use has more than doubled**, from 281 quads in 1980 to 606 in 2024. The largest fall was 2020 (down 4%); 1981 and 2009 each fell about 1%.
 - **China alone used 28% of it in 2024**: 171 quads, against 95 for the United States and 37 for India. China used 19 quads in 1980; India 3.
-- **Fossil fuels still supply about 88% of the world's energy**, down from 94% in 1980. Oil is the largest at about 200 quads, then coal at about 180 and gas at about 155.
+- **Fossil fuels still supply about 89% of the world's energy**, down from 94% in 1980. Oil is the largest at about 200 quads, then coal at about 180 and gas at about 155.
 - **Coal has more than doubled** (79 quads in 1980, 180 in 2024), and China burns 59% of the world's coal (105 quads).
 - **Renewables have grown fivefold** (9 to 43 quads, 7% of the total) and nuclear nearly fourfold (8 to 28 quads, 5%).
 - **Asia and Oceania use almost half the world's energy** (288 quads, 47%), up from 49 quads in 1980. Europe now uses less than in 1980.
