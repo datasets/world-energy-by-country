@@ -1,4 +1,4 @@
-Energy produced and used in 226 countries and territories every year from 1980 to 2024, split by fuel (coal, oil, gas, nuclear, renewables), in one unit, quadrillion Btu ("quads"). The world used 606 quads in 2024, more than twice the 281 of 1980.
+Energy produced and used each year from 1980 to 2024 in 226 countries, territories and former states, split by fuel (coal, oil, gas, nuclear, renewables), in one unit, quadrillion Btu ("quads"). The world used 606 quads in 2024, more than twice the 281 of 1980.
 
 ## What stands out
 
